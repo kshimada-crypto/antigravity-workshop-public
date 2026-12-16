@@ -17,18 +17,34 @@ Google Antigravity のワークショップ（ハンズオン）で使う作業�
 
 ## 使い方
 
-1. ホームフォルダ（`C:\Users\<ユーザー名>`）で、次のコマンドを実行します。作業用のフォルダ `agy2-projects` ができます
+ワークショップでは、ホームフォルダの下の作業用フォルダ `agy2-projects` を Antigravity のプロジェクトにします。このリポジトリは、その**中**に clone します。
 
-   ```
-   git clone https://github.com/kshimada-crypto/antigravity-workshop-public.git agy2-projects
+1. PowerShell で `agy2-projects` フォルダに移動します
+
+   ```powershell
+   cd $env:USERPROFILE\agy2-projects
    ```
 
-2. Antigravity で新しいプロジェクトを作り、`agy2-projects` フォルダを選びます
+2. 次のコマンドで clone します。`agy2-projects` の中に `antigravity-workshop-public` フォルダができます
+
+   ```powershell
+   git clone https://github.com/kshimada-crypto/antigravity-workshop-public.git
+   ```
+
 3. あとは、ワークショップの参加者ガイドに沿って進めてください
 
-Git を使わない場合は、このページの「Code」→「Download ZIP」でダウンロードし、中のファイルを `agy2-projects` フォルダに展開してください。
+```
+agy2-projects/                     ← Antigravity のプロジェクト
+└── antigravity-workshop-public/   ← このリポジトリ
+    ├── 議事録A.md
+    ├── 議事録B.md
+    ├── 議事録C.md
+    └── アンケート.csv
+```
+
+Git を使わない場合は、このページの「Code」→「Download ZIP」でダウンロードし、`agy2-projects` の中に `antigravity-workshop-public` という名前で展開してください。
 
 ## 注意
 
-- ワークショップの中で Antigravity が作ったファイル（まとめた表や報告書など）は、このフォルダの中にできます。手元で自由に使ってかまいません
+- ワークショップの中で Antigravity が作ったファイル（まとめた表や報告書など）は、`agy2-projects` の中にできます。手元で自由に使ってかまいません
 - このリポジトリへの push はできません。変更を共有する必要はありません
