@@ -1,0 +1,8 @@
+# テキストは改行を自動で揃える（リポジトリ内は LF）
+* text=auto
+
+# Markdown は LF のまま
+*.md text eol=lf
+
+# CSV は BOM 付き UTF-8 のまま、改行も変換しない（Excel で開くため）
+*.csv -text
